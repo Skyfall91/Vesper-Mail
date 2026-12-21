@@ -22,7 +22,7 @@ The intended audience is the general public, with interoperability with existing
 
 Only macOS and iOS targets were built on this Mac. The iOS package is deliberately unsigned and the simulator service is unavailable, so device install and simulator smoke tests were not performed. No macOS disk image was produced: `hdiutil` requires a macOS disk-image helper that this sandbox blocks. The build produces a universal `.app`, `.zip`, and unsigned direct-install `.pkg`; the package needs a local Gatekeeper decision. `make-dmg.sh` is provided for a macOS environment that can run DiskImages.framework helpers.
 
-Three visual directions for a more deliberate DMG window are in [the installer mockups](../design/macos-dmg-mockups.svg). The mockups are concepts; no final DMG background has been selected or installed yet.
+Three cyber-technical Finder window concepts—Nightwire, Relay, and Phase—are in [the installer mockups](../design/macos-dmg-mockups.svg). The release page groups each available package under one version; these concepts are still design proposals, not a finished DMG background.
 
 The Windows, Linux, and Android build scripts cannot produce verified packages until run with their platform SDKs. Their native projects are source/build inputs, not finished release binaries. No Windows, Linux, or Android binary is included here.
 

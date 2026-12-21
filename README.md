@@ -1,6 +1,6 @@
 # Vesper Mail
 
-[Preview downloads](https://github.com/Skyfall91/Vesper-Mail/releases/latest) · [DMG design mockups](design/macos-dmg-mockups.svg)
+[Versioned preview downloads](https://github.com/Skyfall91/Vesper-Mail/releases) · [Cyber DMG design mockups](design/macos-dmg-mockups.svg)
 
 Vesper Mail is a from-scratch mail service written in Rust, with a small responsive browser app and an original framed protocol named **PULSE** (Private User Link and Secure Exchange). Its encrypted message container is **Vesper Veil**; the local private-key store is the **Vesper Vault**.
 
