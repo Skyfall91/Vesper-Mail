@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Vesper Mail</string>
+    <string name="setup_intro">Dein Postfach bleibt auf diesem Gerät. Du brauchst keine eigene Domain.</string>
+    <string name="mailbox_name">Postfachname</string>
+    <string name="account_password">Passwort (mindestens 12 Zeichen)</string>
+    <string name="local_mailbox_note">Nachrichten an hinzugefügte Kontakte werden automatisch verschlüsselt.</string>
+    <string name="create_mailbox">Los geht's</string>
+    <string name="password_invalid">Wähle einen Postfachnamen und ein Passwort mit mindestens 12 Zeichen.</string>
+    <string name="setup_failed">Das Postfach konnte nicht erstellt werden. Bitte versuche es erneut.</string>
+    <string name="service_failed">Der lokale Dienst konnte nicht starten. Prüfe den privaten Speicher und die Ports 8080 und 17443.</string>
+    <string name="retry">Erneut versuchen</string>
+</resources>

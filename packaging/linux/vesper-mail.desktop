@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Vesper Mail
+Comment=Private local mail workspace
+Exec=vesper-mail
+Icon=vesper-mail
+Terminal=false
+Type=Application
+Categories=Office;Email;
+StartupNotify=true

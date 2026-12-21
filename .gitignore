@@ -1,0 +1,7 @@
+/data/
+/dist/
+/target/
+*.tmp
+.DS_Store
+/work/
+/.superpowers/

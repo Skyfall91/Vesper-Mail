@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Vesper Mail</string>
+    <string name="setup_intro">Your mailbox stays on this device. No domain setup is needed.</string>
+    <string name="mailbox_name">Mailbox name</string>
+    <string name="account_password">Password (at least 12 characters)</string>
+    <string name="local_mailbox_note">Messages are encrypted automatically for contacts you add.</string>
+    <string name="create_mailbox">Get started</string>
+    <string name="password_invalid">Choose a mailbox name and a password with at least 12 characters.</string>
+    <string name="setup_failed">Mailbox setup failed. Please try again.</string>
+    <string name="service_failed">The local service could not start. Check its private storage and ports 8080 and 17443.</string>
+    <string name="retry">Try again</string>
+</resources>

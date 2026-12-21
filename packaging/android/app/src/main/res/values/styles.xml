@@ -1,0 +1,11 @@
+<resources>
+    <style name="VesperTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#185B78</item>
+        <item name="android:statusBarColor">#EEF2F4</item>
+        <item name="android:navigationBarColor">#EEF2F4</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7f4">
+  <meta name="description" content="Vesper Mail, a locally run mail service with end-to-end encrypted messages.">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/app.css?v=10">
+  <title>Vesper Mail</title>
+</head>
+<body>
+  <main id="app">
+    <section class="login-card" id="login-view">
+      <div class="login-language">
+        <label class="visually-hidden" for="language-login" data-i18n="language">Language</label>
+        <select class="language-select" id="language-login" aria-label="Language">
+          <option value="en">English</option><option value="de">Deutsch</option>
+        </select>
+      </div>
+      <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+      <h1>Vesper Mail</h1>
+      <div class="account-tabs" role="group" aria-label="Mailbox access" data-i18n-aria-label="mailboxAccess">
+        <button class="account-tab active" id="open-mailbox-tab" type="button" aria-pressed="true" aria-controls="open-mailbox-panel" data-i18n="signIn">Open mailbox</button>
+        <button class="account-tab" id="create-mailbox-tab" type="button" aria-pressed="false" aria-controls="create-mailbox-panel" data-i18n="createMailbox">Create mailbox</button>
+      </div>
+      <section id="open-mailbox-panel" aria-labelledby="open-mailbox-tab">
+        <p class="intro" data-i18n="loginIntro">Use the address and password you chose when you created your mailbox.</p>
+        <form id="login-form">
+          <label for="account" data-i18n="mailAccount">Mail account</label>
+          <input id="account" name="account" type="email" autocomplete="username" placeholder="name@vesper.test" required>
+          <label for="server-password" data-i18n="accountPassword">Mailbox password</label>
+          <input id="server-password" name="password" type="password" maxlength="128" autocomplete="current-password" required>
+          <p class="field-help" data-i18n="passwordRules">At least 12 characters. Numbers are allowed. This is also the password for your encryption keys.</p>
+          <button class="primary wide" type="submit" data-i18n="signIn">Open mailbox</button>
+        </form>
+        <p class="hint" data-i18n="forgotMailboxHelp">Forgot the password? It cannot be reset. Create a new mailbox with a different name; the old one will remain locked.</p>
+      </section>
+      <section class="hidden" id="create-mailbox-panel" aria-labelledby="create-mailbox-tab">
+        <p class="intro" data-i18n="createMailboxIntro">Choose a name and a password. Vesper Mail will open the new mailbox automatically.</p>
+        <form id="register-form">
+          <label for="new-mailbox-name" data-i18n="mailboxName">Mailbox name</label>
+          <input id="new-mailbox-name" name="mailbox" type="text" inputmode="email" autocapitalize="none" autocomplete="username" maxlength="64" placeholder="your-name" required>
+          <p class="address-preview"><span data-i18n="yourAddress">Your address</span> <output id="address-preview">your-name@vesper.test</output></p>
+          <label for="new-mailbox-password" data-i18n="newMailboxPassword">Create a password</label>
+          <input id="new-mailbox-password" name="password" type="password" minlength="12" maxlength="128" autocomplete="new-password" required>
+          <p class="field-help" data-i18n="passwordRules">At least 12 characters. Numbers are allowed. This is also the password for your encryption keys.</p>
+          <label for="confirm-mailbox-password" data-i18n="repeatPassword">Enter the password again</label>
+          <input id="confirm-mailbox-password" name="confirm-password" type="password" minlength="12" maxlength="128" autocomplete="new-password" required>
+          <button class="primary wide" type="submit" data-i18n="createMailbox">Create mailbox</button>
+        </form>
+        <p class="hint" data-i18n="localAddressHelp">This address works only on this device. Public email services are not connected.</p>
+        <p class="hint" data-i18n="noPasswordReset">Save the password somewhere safe. There is no password reset.</p>
+      </section>
+      <p class="status" id="login-status" role="status"></p>
+    </section>
+
+    <section id="mail-view" class="mail-shell hidden">
+      <header class="topbar">
+        <div class="brand"><div class="brand-mark small" aria-hidden="true"><span></span><span></span><span></span></div><strong>Vesper Mail</strong></div>
+        <div class="top-actions">
+          <span id="account-label" class="account-label"></span>
+          <label class="visually-hidden" for="language-mail" data-i18n="language">Language</label>
+          <select class="language-select" id="language-mail" aria-label="Language">
+            <option value="en">English</option><option value="de">Deutsch</option>
+          </select>
+          <button class="quiet" id="settings-button" data-i18n="people">People</button>
+          <button class="quiet" id="help-button" data-i18n="about">Guide</button>
+          <button class="quiet" id="logout-button" data-i18n="signOut">Sign out</button>
+        </div>
+      </header>
+      <p id="first-run-status" class="setup-status hidden" role="status"></p>
+      <div class="workspace">
+        <aside class="rail" aria-label="Mailbox folders" data-i18n-aria-label="mailboxFolders">
+          <button class="compose-button" id="compose-button" data-i18n="compose">Compose</button>
+          <nav>
+            <button class="folder active" data-folder="INBOX"><span data-i18n="inbox">Inbox</span><b id="inbox-count"></b></button>
+            <button class="folder" data-folder="Sent" data-i18n="sent">Sent</button>
+          </nav>
+          <div class="rail-bottom"><span class="service-mark" aria-hidden="true"></span><span data-i18n="localService">Local service</span></div>
+        </aside>
+        <section class="message-list-panel" aria-label="Messages" data-i18n-aria-label="messages">
+          <div class="list-heading"><h2 id="folder-title" data-i18n="inbox">Inbox</h2><button id="refresh-button" class="quiet" data-i18n="refresh">Refresh</button></div>
+          <div id="message-list" class="message-list"></div>
+          <div id="empty-list" class="empty-state hidden"><strong data-i18n="noMessages">No messages yet</strong><p data-i18n="emptyInbox">Messages for this account will appear here.</p><div id="first-contact-setup" class="first-contact-setup"><h3 data-i18n="firstStepsTitle">Your first message</h3><p data-i18n="firstContactHelp">Your encryption keys are ready. Follow the steps below to add someone and send a message.</p><ol class="guide-list"><li data-i18n="stepShareContact">In People, choose Share my contact and send the downloaded file to the person.</li><li data-i18n="stepAddContact">Ask them to send their contact file. Choose Add someone and select that file.</li><li data-i18n="stepCheckCode">Compare the safety code in person or by phone. If it matches, tick the box and choose Add contact.</li><li data-i18n="stepWriteMessage">Choose Compose, select the contact, write the subject and message, then choose Send. It is encrypted automatically.</li></ol><button class="primary" id="first-contact-button" data-i18n="addSomeone">Add someone</button></div></div>
+        </section>
+        <section class="reader" aria-label="Message content" data-i18n-aria-label="messageContent">
+          <div class="reader-empty" id="reader-empty"><h2 data-i18n="openAMessage">Open a message</h2><p data-i18n="readerHint">Choose a message from the list, or compose a new one.</p><p class="trust-note" data-i18n="encryptedBeforeDelivery">Messages are encrypted before they reach the local service.</p></div>
+          <article id="message-view" class="message-view hidden"></article>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="compose-dialog" class="dialog compose-dialog">
+    <form method="dialog" class="dialog-form" id="compose-form">
+      <div class="dialog-head"><h2 data-i18n="newMessage">New message</h2><button class="quiet close-dialog" type="button" data-i18n="close">Close</button></div><p class="inline-guide" data-i18n="composeSteps">Choose a contact, write a subject and message, then choose Send. The message is encrypted automatically.</p>
+      <label for="recipient" data-i18n="to">To</label><select id="recipient" required><option value="" data-i18n="chooseContact">Choose a contact</option></select>
+      <label for="subject" data-i18n="subject">Subject</label><input id="subject" maxlength="500" required placeholder="Subject" data-i18n-placeholder="subject">
+      <label for="body" data-i18n="message">Message</label><textarea id="body" rows="9" required placeholder="Write your message" data-i18n-placeholder="writeMessage"></textarea>
+      <label for="attachments"><span data-i18n="attachments">Attachments</span> <small data-i18n="attachmentLimit">(up to 10 files, 3 MiB total)</small></label><input id="attachments" type="file" multiple><p class="attachment-summary" id="attachment-summary" role="status"></p>
+      <div class="compose-foot"><span class="lock-label" data-i18n="endToEndEncrypted">End-to-end encrypted</span><button class="primary" id="send-button" type="submit" data-i18n="send">Send</button></div>
+      <p class="status" id="compose-status" role="status"></p>
+    </form>
+  </dialog>
+
+  <dialog id="vault-dialog" class="dialog settings-dialog">
+    <div class="dialog-form">
+      <div class="dialog-head"><h2 data-i18n="people">People</h2><button class="quiet close-dialog" type="button" data-i18n="close">Close</button></div>
+      <section id="vault-create" class="vault-section hidden"><h3 data-i18n="finishEncryption">Finish setting up encryption</h3><p data-i18n="finishEncryptionHelp">Enter your mailbox password to try again.</p><label for="vault-password-create" data-i18n="accountPassword">Mailbox password</label><input id="vault-password-create" type="password" maxlength="128" autocomplete="current-password"><button class="primary" id="create-vault-button" data-i18n="continue">Continue</button></section>
+      <section id="vault-unlock" class="vault-section hidden"><h3 data-i18n="unlockVault">Open your saved keys</h3><p id="vault-identity"></p><p data-i18n="savedKeysHelp">Enter the password used to save these keys. New setups use your mailbox password.</p><label for="vault-password-unlock" data-i18n="savedKeysPassword">Password for saved keys</label><input id="vault-password-unlock" type="password" maxlength="128" autocomplete="current-password"><button class="primary" id="unlock-vault-button" data-i18n="continue">Continue</button></section>
+      <section id="vault-ready" class="vault-section hidden"><div class="ready-line"><div><h3 data-i18n="encryptionReady">Encryption is ready</h3><p id="identity-ready"></p></div></div><p data-i18n="contactExchangeHelp">Follow these steps to add someone:</p><ol class="guide-list"><li data-i18n="stepShareContact">In People, choose Share my contact and send the downloaded file to the person.</li><li data-i18n="stepAddContact">Ask them to send their contact file. Choose Add someone and select that file.</li><li data-i18n="stepCheckCode">Compare the safety code in person or by phone. If it matches, tick the box and choose Add contact.</li></ol><p id="legacy-contact-notice" class="legacy-contact-notice hidden" data-i18n="legacyContactsRequireReimport">Add each person's contact again to finish setting up encryption.</p><button id="export-contact-button" class="secondary" data-i18n="shareYourContact">Share my contact</button><button id="import-contact-button" class="secondary" data-i18n="addSomeone">Add someone</button><input id="contact-file" class="hidden" type="file" accept=".vcontact,application/octet-stream">
+        <section id="contact-confirm" class="trust-confirm hidden" aria-labelledby="contact-confirm-title"><h3 id="contact-confirm-title" data-i18n="checkSafetyCode">Check the safety code</h3><p><span data-i18n="contactFileFor">Contact file for</span> <strong id="contact-pending-identity"></strong></p><p data-i18n="safetyCodeHelp">Compare this code with the person using another way to reach them, such as a phone call.</p><code id="contact-pending-code"></code><details><summary data-i18n="fullFingerprint">Full fingerprint</summary><code id="contact-pending-fingerprint"></code></details><label class="check-label"><input id="safety-code-confirm" type="checkbox"><span data-i18n="safetyCodeConfirmed">I checked that the code matches.</span></label><div class="confirm-actions"><button class="primary" id="confirm-contact-button" type="button" data-i18n="addContact">Add contact</button><button class="quiet" id="cancel-contact-button" type="button" data-i18n="cancel">Cancel</button></div></section>
+        <div id="contact-list" class="contacts-list"></div></section>
+      <p class="status" id="vault-status" role="status"></p>
+    </div>
+  </dialog>
+  <dialog id="info-dialog" class="dialog guide-dialog"><div class="dialog-form"><div class="dialog-head"><h2 data-i18n="guideTitle">Step-by-step guide</h2><button class="quiet close-dialog" type="button" data-i18n="close">Close</button></div><p data-i18n="guideIntro">Here is the path from a new mailbox to your first message.</p><h3 class="guide-section-title" data-i18n="accountStepsTitle">Create and open your mailbox</h3><ol class="guide-list"><li data-i18n="accountStepOne">Enter a mailbox name. The app adds @vesper.test for you.</li><li data-i18n="accountStepTwo">Choose a password with at least 12 characters and tap Get started.</li><li data-i18n="accountStepThree">Sign in with the full address shown during setup and the same password. Encryption starts automatically.</li></ol><h3 class="guide-section-title" data-i18n="contactStepsTitle">Add someone</h3><ol class="guide-list"><li data-i18n="stepShareContact">In People, choose Share my contact and send the downloaded file to the person.</li><li data-i18n="stepAddContact">Ask them to send their contact file. Choose Add someone and select that file.</li><li data-i18n="stepCheckCode">Compare the safety code in person or by phone. If it matches, tick the box and choose Add contact.</li></ol><h3 class="guide-section-title" data-i18n="sendStepsTitle">Send a message</h3><ol class="guide-list"><li data-i18n="stepWriteMessage">Choose Compose, select the contact, write the subject and message, then choose Send. It is encrypted automatically.</li></ol><p class="guide-note" data-i18n="guideLocalLimit">This version only delivers to Vesper mailboxes on this device. Public email and other mail services are not connected yet.</p><p data-i18n="vaultCopy">Your private keys are saved in this browser and protected by your mailbox password.</p><nav class="docs-links" aria-label="Project documentation" data-i18n-aria-label="projectDocumentation"><a href="/docs/ERSTE_SCHRITTE.md" data-i18n="germanGuide">German guide</a><a href="/docs/ARCHITECTURE.md" data-i18n="architecture">Architecture</a><a href="/docs/PULSE_PROTOCOL.md">PULSE</a><a href="/docs/VESPER_VEIL_FORMAT.md">Vesper Veil</a><a href="/docs/ENCRYPTION.md" data-i18n="encryption">Encryption</a><a href="/docs/SECURITY_REVIEW.md" data-i18n="securityReview">Security review</a><a href="/docs/OPERATIONS.md" data-i18n="localSetup">Local setup</a></nav></div></dialog>
+  <script src="/app.js?v=10" defer></script>
+</body>
+</html>

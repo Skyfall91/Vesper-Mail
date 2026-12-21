@@ -1,0 +1,4 @@
+module VesperNative {
+    header "vesper_native.h"
+    export *
+}

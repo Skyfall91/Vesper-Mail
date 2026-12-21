@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(vesper_android LANGUAGES C CXX)
+add_library(vesper_mail SHARED native_bridge.cpp)
+target_include_directories(vesper_mail PRIVATE "../../../../../shared")
+target_link_libraries(vesper_mail PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/../jniLibs/${ANDROID_ABI}/libvesper_mail.a" log android)
