@@ -2,88 +2,88 @@
   <title id="title">Vesper Mail cyber macOS installer mockups</title>
   <desc id="description">Three detailed Finder disk image concepts named Nightwire, Relay, and Phase. Each shows the app being dragged to Applications.</desc>
   <defs>
-    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07131c"/><stop offset=".58" stop-color="#0c1a26"/><stop offset="1" stop-color="#111728"/></linearGradient>
-    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10232f"/><stop offset="1" stop-color="#07131c"/></linearGradient>
-    <linearGradient id="relay" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b2926"/><stop offset="1" stop-color="#111915"/></linearGradient>
-    <linearGradient id="phase" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#241c39"/><stop offset="1" stop-color="#111329"/></linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1412"/><stop offset=".58" stop-color="#171821"/><stop offset="1" stop-color="#1a1723"/></linearGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#15231d"/><stop offset="1" stop-color="#0a1412"/></linearGradient>
+    <linearGradient id="relay" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1a241e"/><stop offset="1" stop-color="#15181b"/></linearGradient>
+    <linearGradient id="phase" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#241e2e"/><stop offset="1" stop-color="#171b18"/></linearGradient>
     <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#26323d"/><stop offset="1" stop-color="#1b2630"/></linearGradient>
-    <linearGradient id="folder-cyan" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#83eff0"/><stop offset="1" stop-color="#258caa"/></linearGradient>
-    <linearGradient id="folder-lime" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d4f77b"/><stop offset="1" stop-color="#7eae39"/></linearGradient>
-    <linearGradient id="folder-violet" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dc9dff"/><stop offset="1" stop-color="#8656d1"/></linearGradient>
+    <linearGradient id="folder-cyan" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b89bce"/><stop offset="1" stop-color="#6e9879"/></linearGradient>
+    <linearGradient id="folder-lime" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c0a4d5"/><stop offset="1" stop-color="#719574"/></linearGradient>
+    <linearGradient id="folder-violet" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b594ca"/><stop offset="1" stop-color="#6a8b73"/></linearGradient>
     <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="17" flood-color="#000814" flood-opacity=".42"/></filter>
-    <marker id="arrow-cyan" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#65e4e6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
-    <marker id="arrow-lime" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#c2ec62" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
-    <marker id="arrow-violet" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#d396ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-cyan" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#8dbd98" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-lime" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#90b884" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-violet" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1l7 4-7 4" fill="none" stroke="#b99dd2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
   </defs>
   <rect width="1600" height="900" fill="url(#board)"/>
   <path d="M0 126h1600M0 737h1600" stroke="#203442" stroke-width="1"/>
-  <path d="M0 130h356m26 0h8M1192 130h280m24 0h104" stroke="#51bfc9" stroke-width="1" opacity=".55"/>
-  <circle cx="368" cy="130" r="2.5" fill="#65e4e6"/><circle cx="1484" cy="130" r="2.5" fill="#65e4e6"/>
+  <path d="M0 130h356m26 0h8M1192 130h280m24 0h104" stroke="#82a98d" stroke-width="1" opacity=".55"/>
+  <circle cx="368" cy="130" r="2.5" fill="#8dbd98"/><circle cx="1484" cy="130" r="2.5" fill="#8dbd98"/>
   <text x="64" y="70" fill="#e5f0f3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="34" font-weight="680" letter-spacing="-1.1">Vesper Mail / macOS installer</text>
-  <text x="66" y="103" fill="#a9bbc4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="16">Cybernetic surface studies. The familiar Mac install move stays clear.</text>
+  <text x="66" y="103" fill="#a9bbc4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="16">Emerald circuits meet restrained violet. The familiar Mac install move stays clear.</text>
   <text x="1535" y="68" text-anchor="end" fill="#80a0ae" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="650" letter-spacing="1.5">LOCAL PREVIEW  /  DESIGN ROUND 02</text>
   <path d="M64 150h1472" stroke="#293c49" stroke-width="1"/>
-  <text x="65" y="178" fill="#8ce2e5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">NIGHTWIRE</text>
+  <text x="65" y="178" fill="#c2a8d2" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">NIGHTWIRE</text>
   <text x="565" y="178" fill="#c7eb74" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">RELAY</text>
-  <text x="1065" y="178" fill="#d5a5ff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">PHASE</text>
-  <text x="65" y="199" fill="#849ba7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12">Oscilloscope trace / midnight cyan</text>
-  <text x="565" y="199" fill="#849ba7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12">Packet route / graphite and ion lime</text>
-  <text x="1065" y="199" fill="#849ba7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12">Spectrum field / violet and cold blue</text>
+  <text x="1065" y="178" fill="#c4abd6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700" letter-spacing="1.2">PHASE</text>
+  <text x="65" y="199" fill="#849ba7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12">Emerald trace / quiet violet nodes</text>
+  <text x="565" y="199" fill="#849ba7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12">Sage routing / plum hardware</text>
+  <text x="1065" y="199" fill="#849ba7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12">Violet spectrum / green waveform</text>
 
   <!-- NIGHTWIRE -->
   <g filter="url(#shadow)">
-    <rect x="55" y="218" width="475" height="420" rx="13" fill="#111c25" stroke="#3a7580"/>
+    <rect x="55" y="218" width="475" height="420" rx="13" fill="#111c25" stroke="#66866d"/>
     <path d="M68 218h449a13 13 0 0 1 13 13v36H55v-36a13 13 0 0 1 13-13z" fill="url(#chrome)"/>
     <path d="M55 267h475" stroke="#30434e"/>
     <circle cx="79" cy="243" r="5.5" fill="#ed6a5e"/><circle cx="98" cy="243" r="5.5" fill="#e9b64e"/><circle cx="117" cy="243" r="5.5" fill="#5ac56c"/>
     <text x="292" y="248" text-anchor="middle" fill="#d7e5e9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" font-weight="600">Vesper Mail</text>
     <rect x="56" y="268" width="473" height="369" fill="url(#night)"/>
-    <path d="M57 317h64v-18h40m-104 18v48h37m379-64h-62v18h-38m100 76h-38v18h-54" fill="none" stroke="#2b5663" stroke-width="1.2" opacity=".72"/>
-    <circle cx="121" cy="299" r="2.5" fill="#65e4e6"/><circle cx="159" cy="299" r="2.5" fill="#65e4e6"/><circle cx="432" cy="301" r="2.5" fill="#65e4e6"/><circle cx="430" cy="381" r="2.5" fill="#65e4e6"/>
-    <text x="80" y="298" fill="#6298a4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" letter-spacing="1.2">INSTALL / 01</text>
-    <rect x="103" y="337" width="76" height="76" rx="18" fill="#e9f5f4" stroke="#80c9cb"/>
+    <path d="M57 317h64v-18h40m-104 18v48h37m379-64h-62v18h-38m100 76h-38v18h-54" fill="none" stroke="#355642" stroke-width="1.2" opacity=".72"/>
+    <circle cx="121" cy="299" r="2.5" fill="#8dbd98"/><circle cx="159" cy="299" r="2.5" fill="#8dbd98"/><circle cx="432" cy="301" r="2.5" fill="#8dbd98"/><circle cx="430" cy="381" r="2.5" fill="#8dbd98"/>
+    <text x="80" y="298" fill="#9588a6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" letter-spacing="1.2">INSTALL / 01</text>
+    <rect x="103" y="337" width="76" height="76" rx="18" fill="#e9f5f4" stroke="#a99ab9"/>
     <path d="M115 365c18-14 40-15 54-19M118 388h47" fill="none" stroke="#182e37" stroke-width="2.5" stroke-linecap="round"/>
-    <path d="M126 391v-17m14 17v-26m14 26v-13" stroke="#238899" stroke-width="5" stroke-linecap="round"/>
+    <path d="M126 391v-17m14 17v-26m14 26v-13" stroke="#6c9475" stroke-width="5" stroke-linecap="round"/>
     <text x="141" y="437" text-anchor="middle" fill="#e4f0f2" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600">Vesper Mail</text>
-    <path d="M195 375h183" fill="none" stroke="#65e4e6" stroke-width="2.4" marker-end="url(#arrow-cyan)"/>
-    <path d="M216 375v-12m33 12v8m36-8v-15m33 15v8" stroke="#65e4e6" stroke-width="1.2" opacity=".72"/>
-    <circle cx="216" cy="375" r="3" fill="#b9fcf8"/><circle cx="249" cy="375" r="3" fill="#65e4e6"/><circle cx="285" cy="375" r="3" fill="#65e4e6"/><circle cx="318" cy="375" r="3" fill="#65e4e6"/>
-    <path d="M397 360h31l11 10h34a8 8 0 0 1 8 8v33a8 8 0 0 1-8 8h-74a8 8 0 0 1-8-8v-43a8 8 0 0 1 8-8z" fill="url(#folder-cyan)" stroke="#62c8d3"/>
-    <path d="M391 380h88" stroke="#b6ffff" stroke-width="2" opacity=".85"/>
+    <path d="M195 375h183" fill="none" stroke="#8dbd98" stroke-width="2.4" marker-end="url(#arrow-cyan)"/>
+    <path d="M216 375v-12m33 12v8m36-8v-15m33 15v8" stroke="#8dbd98" stroke-width="1.2" opacity=".72"/>
+    <circle cx="216" cy="375" r="3" fill="#e5ddec"/><circle cx="249" cy="375" r="3" fill="#8dbd98"/><circle cx="285" cy="375" r="3" fill="#8dbd98"/><circle cx="318" cy="375" r="3" fill="#8dbd98"/>
+    <path d="M397 360h31l11 10h34a8 8 0 0 1 8 8v33a8 8 0 0 1-8 8h-74a8 8 0 0 1-8-8v-43a8 8 0 0 1 8-8z" fill="url(#folder-cyan)" stroke="#a28eb8"/>
+    <path d="M391 380h88" stroke="#efebf2" stroke-width="2" opacity=".85"/>
     <text x="433" y="437" text-anchor="middle" fill="#e4f0f2" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600">Applications</text>
-    <path d="M80 471h423" stroke="#28404a"/>
-    <path d="M80 496h29m8 0h28" stroke="#65e4e6" stroke-width="2"/><circle cx="113" cy="496" r="2" fill="#65e4e6"/>
-    <text x="80" y="521" fill="#b9fcf8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="700" letter-spacing=".45">DRAG VESPER MAIL TO APPLICATIONS</text>
+    <path d="M80 471h423" stroke="#3f4d43"/>
+    <path d="M80 496h29m8 0h28" stroke="#8dbd98" stroke-width="2"/><circle cx="113" cy="496" r="2" fill="#8dbd98"/>
+    <text x="80" y="521" fill="#e5ddec" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="700" letter-spacing=".45">DRAG VESPER MAIL TO APPLICATIONS</text>
     <text x="80" y="544" fill="#98aeb7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11">Then launch it from your Applications folder.</text>
-    <path d="M80 573h423" stroke="#28404a"/>
-    <text x="80" y="598" fill="#577783" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" letter-spacing="1">LOCAL BUILD</text>
-    <text x="503" y="598" text-anchor="end" fill="#577783" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" letter-spacing="1">PORT 01 / READY</text>
+    <path d="M80 573h423" stroke="#3f4d43"/>
+    <text x="80" y="598" fill="#718171" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" letter-spacing="1">LOCAL BUILD</text>
+    <text x="503" y="598" text-anchor="end" fill="#718171" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" letter-spacing="1">PORT 01 / READY</text>
   </g>
 
   <!-- RELAY -->
   <g filter="url(#shadow)">
-    <rect x="555" y="218" width="475" height="420" rx="13" fill="#151f1c" stroke="#76864b"/>
+    <rect x="555" y="218" width="475" height="420" rx="13" fill="#151f1c" stroke="#82738f"/>
     <path d="M568 218h449a13 13 0 0 1 13 13v36H555v-36a13 13 0 0 1 13-13z" fill="url(#chrome)"/>
     <path d="M555 267h475" stroke="#39453b"/>
     <circle cx="579" cy="243" r="5.5" fill="#ed6a5e"/><circle cx="598" cy="243" r="5.5" fill="#e9b64e"/><circle cx="617" cy="243" r="5.5" fill="#5ac56c"/>
     <text x="792" y="248" text-anchor="middle" fill="#d7e5e9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" font-weight="600">Vesper Mail</text>
     <rect x="556" y="268" width="473" height="369" fill="url(#relay)"/>
-    <path d="M580 313h65v20h26m-91-20v44h43m379-45h-64v22h-31m95 59h-42v21h-36m-374 90h58v-20h35m347 39h-63v-19h-35" fill="none" stroke="#576342" stroke-width="1.2" opacity=".8"/>
-    <circle cx="645" cy="313" r="3" fill="#c2ec62"/><circle cx="671" cy="333" r="3" fill="#c2ec62"/><circle cx="967" cy="313" r="3" fill="#c2ec62"/><circle cx="960" cy="392" r="3" fill="#c2ec62"/><circle cx="673" cy="500" r="3" fill="#c2ec62"/><circle cx="931" cy="500" r="3" fill="#c2ec62"/>
-    <text x="580" y="298" fill="#899b5a" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" letter-spacing="1.2">INSTALL / ROUTE</text>
-    <rect x="603" y="337" width="76" height="76" rx="18" fill="#edf4df" stroke="#a8c46b"/>
+    <path d="M580 313h65v20h26m-91-20v44h43m379-45h-64v22h-31m95 59h-42v21h-36m-374 90h58v-20h35m347 39h-63v-19h-35" fill="none" stroke="#776b83" stroke-width="1.2" opacity=".8"/>
+    <circle cx="645" cy="313" r="3" fill="#90b884"/><circle cx="671" cy="333" r="3" fill="#90b884"/><circle cx="967" cy="313" r="3" fill="#90b884"/><circle cx="960" cy="392" r="3" fill="#90b884"/><circle cx="673" cy="500" r="3" fill="#90b884"/><circle cx="931" cy="500" r="3" fill="#90b884"/>
+    <text x="580" y="298" fill="#9e90ad" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" letter-spacing="1.2">INSTALL / ROUTE</text>
+    <rect x="603" y="337" width="76" height="76" rx="18" fill="#edf4df" stroke="#a6a0ad"/>
     <path d="M615 365c18-14 40-15 54-19M618 388h47" fill="none" stroke="#283126" stroke-width="2.5" stroke-linecap="round"/>
-    <path d="M626 391v-17m14 17v-26m14 26v-13" stroke="#779746" stroke-width="5" stroke-linecap="round"/>
+    <path d="M626 391v-17m14 17v-26m14 26v-13" stroke="#759076" stroke-width="5" stroke-linecap="round"/>
     <text x="641" y="437" text-anchor="middle" fill="#e4f0e2" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600">Vesper Mail</text>
-    <path d="M695 375h183" fill="none" stroke="#c2ec62" stroke-width="2.4" marker-end="url(#arrow-lime)"/>
-    <rect x="729" y="366" width="22" height="18" rx="3" fill="#18241e" stroke="#c2ec62"/><text x="740" y="379" text-anchor="middle" fill="#dafa8b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" font-weight="700">01</text>
-    <rect x="790" y="366" width="22" height="18" rx="3" fill="#18241e" stroke="#c2ec62"/><text x="801" y="379" text-anchor="middle" fill="#dafa8b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" font-weight="700">02</text>
-    <path d="M897 360h31l11 10h34a8 8 0 0 1 8 8v33a8 8 0 0 1-8 8h-74a8 8 0 0 1-8-8v-43z" fill="url(#folder-lime)" stroke="#a2c74d"/>
-    <path d="M891 380h88" stroke="#efffae" stroke-width="2" opacity=".88"/>
+    <path d="M695 375h183" fill="none" stroke="#90b884" stroke-width="2.4" marker-end="url(#arrow-lime)"/>
+    <rect x="729" y="366" width="22" height="18" rx="3" fill="#18241e" stroke="#90b884"/><text x="740" y="379" text-anchor="middle" fill="#d0c3dc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" font-weight="700">01</text>
+    <rect x="790" y="366" width="22" height="18" rx="3" fill="#18241e" stroke="#90b884"/><text x="801" y="379" text-anchor="middle" fill="#d0c3dc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" font-weight="700">02</text>
+    <path d="M897 360h31l11 10h34a8 8 0 0 1 8 8v33a8 8 0 0 1-8 8h-74a8 8 0 0 1-8-8v-43z" fill="url(#folder-lime)" stroke="#aaa0b7"/>
+    <path d="M891 380h88" stroke="#e4ddec" stroke-width="2" opacity=".88"/>
     <text x="933" y="437" text-anchor="middle" fill="#e4f0e2" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600">Applications</text>
     <path d="M580 471h423" stroke="#37463a"/>
-    <path d="M580 496h29m8 0h28" stroke="#c2ec62" stroke-width="2"/><circle cx="613" cy="496" r="2" fill="#c2ec62"/>
-    <text x="580" y="521" fill="#dafa8b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="700" letter-spacing=".45">DRAG VESPER MAIL TO APPLICATIONS</text>
+    <path d="M580 496h29m8 0h28" stroke="#90b884" stroke-width="2"/><circle cx="613" cy="496" r="2" fill="#90b884"/>
+    <text x="580" y="521" fill="#d0c3dc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="700" letter-spacing=".45">DRAG VESPER MAIL TO APPLICATIONS</text>
     <text x="580" y="544" fill="#abb7a5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11">Then launch it from your Applications folder.</text>
     <path d="M580 573h423" stroke="#37463a"/>
     <text x="580" y="598" fill="#77845c" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" letter-spacing="1">LOCAL BUILD</text>
@@ -92,28 +92,28 @@
 
   <!-- PHASE -->
   <g filter="url(#shadow)">
-    <rect x="1055" y="218" width="475" height="420" rx="13" fill="#17182a" stroke="#805baa"/>
+    <rect x="1055" y="218" width="475" height="420" rx="13" fill="#17182a" stroke="#796881"/>
     <path d="M1068 218h449a13 13 0 0 1 13 13v36h-475v-36a13 13 0 0 1 13-13z" fill="url(#chrome)"/>
     <path d="M1055 267h475" stroke="#38364e"/>
     <circle cx="1079" cy="243" r="5.5" fill="#ed6a5e"/><circle cx="1098" cy="243" r="5.5" fill="#e9b64e"/><circle cx="1117" cy="243" r="5.5" fill="#5ac56c"/>
-    <text x="1292" y="248" text-anchor="middle" fill="#e5dff2" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" font-weight="600">Vesper Mail</text>
+    <text x="1292" y="248" text-anchor="middle" fill="#ece6ef" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" font-weight="600">Vesper Mail</text>
     <rect x="1056" y="268" width="473" height="369" fill="url(#phase)"/>
-    <path d="M1060 321c44-30 72-30 112 0s73 31 116 0 73-31 114 0 75 31 127 0M1060 335c44-23 72-23 112 0s73 24 116 0 73-24 114 0 75 24 127 0" fill="none" stroke="#6e4aa7" stroke-width="1" opacity=".58"/>
-    <path d="M1060 488c39 18 73 18 113 0s72-18 113 0 73 18 116 0 74-18 127 0M1060 501c39 14 73 14 113 0s72-14 113 0 73 14 116 0 74-14 127 0" fill="none" stroke="#5d4e9a" stroke-width="1" opacity=".7"/>
-    <g fill="#d396ff" opacity=".7"><rect x="1105" y="454" width="3" height="18" rx="1.5"/><rect x="1114" y="445" width="3" height="27" rx="1.5"/><rect x="1123" y="432" width="3" height="40" rx="1.5"/><rect x="1132" y="439" width="3" height="33" rx="1.5"/><rect x="1141" y="449" width="3" height="23" rx="1.5"/><rect x="1150" y="455" width="3" height="17" rx="1.5"/><rect x="1427" y="454" width="3" height="18" rx="1.5"/><rect x="1436" y="445" width="3" height="27" rx="1.5"/><rect x="1445" y="432" width="3" height="40" rx="1.5"/><rect x="1454" y="439" width="3" height="33" rx="1.5"/><rect x="1463" y="449" width="3" height="23" rx="1.5"/></g>
+    <path d="M1060 321c44-30 72-30 112 0s73 31 116 0 73-31 114 0 75 31 127 0M1060 335c44-23 72-23 112 0s73 24 116 0 73-24 114 0 75 24 127 0" fill="none" stroke="#685476" stroke-width="1" opacity=".58"/>
+    <path d="M1060 488c39 18 73 18 113 0s72-18 113 0 73 18 116 0 74-18 127 0M1060 501c39 14 73 14 113 0s72-14 113 0 73 14 116 0 74-14 127 0" fill="none" stroke="#4f7058" stroke-width="1" opacity=".7"/>
+    <g fill="#b99dd2" opacity=".7"><rect x="1105" y="454" width="3" height="18" rx="1.5"/><rect x="1114" y="445" width="3" height="27" rx="1.5"/><rect x="1123" y="432" width="3" height="40" rx="1.5"/><rect x="1132" y="439" width="3" height="33" rx="1.5"/><rect x="1141" y="449" width="3" height="23" rx="1.5"/><rect x="1150" y="455" width="3" height="17" rx="1.5"/><rect x="1427" y="454" width="3" height="18" rx="1.5"/><rect x="1436" y="445" width="3" height="27" rx="1.5"/><rect x="1445" y="432" width="3" height="40" rx="1.5"/><rect x="1454" y="439" width="3" height="33" rx="1.5"/><rect x="1463" y="449" width="3" height="23" rx="1.5"/></g>
     <text x="1080" y="298" fill="#a388c4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" letter-spacing="1.2">INSTALL / PHASE 03</text>
-    <rect x="1103" y="337" width="76" height="76" rx="18" fill="#f0eaff" stroke="#c49be8"/>
+    <rect x="1103" y="337" width="76" height="76" rx="18" fill="#ede8f0" stroke="#c49be8"/>
     <path d="M1115 365c18-14 40-15 54-19M1118 388h47" fill="none" stroke="#2d2340" stroke-width="2.5" stroke-linecap="round"/>
-    <path d="M1126 391v-17m14 17v-26m14 26v-13" stroke="#8c62c2" stroke-width="5" stroke-linecap="round"/>
-    <text x="1141" y="437" text-anchor="middle" fill="#eee9fb" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600">Vesper Mail</text>
-    <path d="M1195 375h183" fill="none" stroke="#d396ff" stroke-width="2.4" marker-end="url(#arrow-violet)"/>
-    <path d="M1219 375c8-17 16-17 24 0s16 17 24 0 16-17 24 0 16 17 24 0" fill="none" stroke="#e9b8ff" stroke-width="1.4"/>
-    <path d="M1397 360h31l11 10h34a8 8 0 0 1 8 8v33a8 8 0 0 1-8 8h-74a8 8 0 0 1-8-8v-43z" fill="url(#folder-violet)" stroke="#b77ce3"/>
-    <path d="M1391 380h88" stroke="#f1d4ff" stroke-width="2" opacity=".9"/>
-    <text x="1433" y="437" text-anchor="middle" fill="#eee9fb" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600">Applications</text>
+    <path d="M1126 391v-17m14 17v-26m14 26v-13" stroke="#789278" stroke-width="5" stroke-linecap="round"/>
+    <text x="1141" y="437" text-anchor="middle" fill="#ebe6ef" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600">Vesper Mail</text>
+    <path d="M1195 375h183" fill="none" stroke="#b99dd2" stroke-width="2.4" marker-end="url(#arrow-violet)"/>
+    <path d="M1219 375c8-17 16-17 24 0s16 17 24 0 16-17 24 0 16 17 24 0" fill="none" stroke="#e9dfed" stroke-width="1.4"/>
+    <path d="M1397 360h31l11 10h34a8 8 0 0 1 8 8v33a8 8 0 0 1-8 8h-74a8 8 0 0 1-8-8v-43z" fill="url(#folder-violet)" stroke="#9e8dab"/>
+    <path d="M1391 380h88" stroke="#e6ddeb" stroke-width="2" opacity=".9"/>
+    <text x="1433" y="437" text-anchor="middle" fill="#ebe6ef" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" font-weight="600">Applications</text>
     <path d="M1080 471h423" stroke="#3d3852"/>
-    <path d="M1080 496h29m8 0h28" stroke="#d396ff" stroke-width="2"/><circle cx="1113" cy="496" r="2" fill="#d396ff"/>
-    <text x="1080" y="521" fill="#edc8ff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="700" letter-spacing=".45">DRAG VESPER MAIL TO APPLICATIONS</text>
+    <path d="M1080 496h29m8 0h28" stroke="#b99dd2" stroke-width="2"/><circle cx="1113" cy="496" r="2" fill="#b99dd2"/>
+    <text x="1080" y="521" fill="#d7cddd" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="700" letter-spacing=".45">DRAG VESPER MAIL TO APPLICATIONS</text>
     <text x="1080" y="544" fill="#b2a9c5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11">Then launch it from your Applications folder.</text>
     <path d="M1080 573h423" stroke="#3d3852"/>
     <text x="1080" y="598" fill="#8776a3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="8" letter-spacing="1">LOCAL BUILD</text>
@@ -123,6 +123,6 @@
   <path d="M64 684h1472" stroke="#293c49" stroke-width="1"/>
   <text x="66" y="723" fill="#e1edf0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="650">One familiar install flow</text>
   <text x="66" y="754" fill="#a9bbc4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14">Open the image  /  Drag Vesper Mail to Applications  /  Eject the image  /  Launch the app</text>
-  <path d="M66 790h50m15 0h11m13 0h50" stroke="#65e4e6" stroke-width="1.5"/><circle cx="123" cy="790" r="2.5" fill="#c2ec62"/><circle cx="142" cy="790" r="2.5" fill="#d396ff"/>
+  <path d="M66 790h50m15 0h11m13 0h50" stroke="#8dbd98" stroke-width="1.5"/><circle cx="123" cy="790" r="2.5" fill="#90b884"/><circle cx="142" cy="790" r="2.5" fill="#b99dd2"/>
   <text x="66" y="827" fill="#718a98" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12">Design concepts only. A finished disk image still needs a signed and notarized macOS app.</text>
 </svg>
