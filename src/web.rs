@@ -710,8 +710,8 @@ fn decode(input: &str) -> String {
             out.push(b' ');
             i += 1
         } else if b[i] == b'%' && i + 2 < b.len() {
-            if let Ok(v) = u8::from_str_radix(&input[i + 1..i + 3], 16) {
-                out.push(v);
+            if let (Some(high), Some(low)) = (hex_digit(b[i + 1]), hex_digit(b[i + 2])) {
+                out.push((high << 4) | low);
                 i += 3
             } else {
                 out.push(b[i]);
@@ -949,7 +949,7 @@ fn response(
 
 #[cfg(test)]
 mod tests {
-    use super::{base64_encode, decode_hex};
+    use super::{base64_encode, decode_hex, form};
 
     #[test]
     fn browser_hex_transport_round_trips_as_standard_base64() {
@@ -963,5 +963,12 @@ mod tests {
         assert!(decode_hex("abc").is_none());
         assert!(decode_hex("0x").is_none());
         assert!(decode_hex("é0").is_none());
+    }
+
+    #[test]
+    fn malformed_percent_escape_before_utf8_does_not_panic() {
+        let fields = form("preferred=%Aé&valid=%2F".as_bytes());
+        assert_eq!(fields.get("preferred").map(String::as_str), Some("%Aé"));
+        assert_eq!(fields.get("valid").map(String::as_str), Some("/"));
     }
 }

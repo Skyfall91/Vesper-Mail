@@ -9,6 +9,7 @@ The open-source [Strix quickstart](https://github.com/usestrix/strix/blob/main/d
 ## Changes made
 
 - The HTTP parser rejects duplicate headers, folded headers, and `Transfer-Encoding`; it limits header and body sizes, checks the `Host` and `Origin`, and requires the expected form content type for POST requests.
+- The browser form decoder now processes percent escapes byte by byte. A malformed escape followed by multibyte UTF-8 previously caused an HTTP worker panic; the regression is covered by a test and the live query probe now returns normally.
 - Authentication failures are limited to five per account per minute. Login tracking is capped at 4,096 accounts. Account passwords are capped at 128 bytes before PBKDF2 runs.
 - The HTTP and PULSE listeners each cap active connections at 8. PULSE frames and HTTP request bodies are limited to 8 MiB; encrypted sends are limited to 5 MiB of base64 envelope content. Browser sessions are capped at 4,096.
 - Browser responses use a restrictive content security policy, disable browser caching, prevent framing, and set content type and cross-origin protections. The service worker caches only versioned static JavaScript, CSS, and manifest assets; it bypasses HTML navigations, WebAssembly, its own script, and API responses.
@@ -23,8 +24,9 @@ The open-source [Strix quickstart](https://github.com/usestrix/strix/blob/main/d
 
 ## Verification
 
-- `cargo test --workspace --all-targets`: 72 tests passed, including NIST ACVP reference vectors for ML-KEM-1024 and ML-DSA-87, PULSE handshake/record and identity tests, native CLI field encoding, and backup tamper, wrong-passphrase, traversal, symlink, size-limit, and restore cases.
-- Local HTTP and PULSE probes verified host/origin rejection, security headers, login throttling, duplicate-header and transfer-encoding rejection, authenticated mailbox access, and rejection of plaintext sends.
+- `cargo test --workspace --all-targets`: 77 tests passed, including NIST ACVP reference vectors for ML-KEM-1024 and ML-DSA-87, PULSE handshake/record and identity tests, malformed UTF-8 form decoding, native CLI field encoding, and backup tamper, wrong-passphrase, traversal, symlink, size-limit, and restore cases.
+- Live HTTP probes against a disposable loopback instance verified host/origin rejection, security headers, anonymous mailbox denial, duplicate-header and transfer-encoding rejection, malformed percent/UTF-8 query handling, registration, session-cookie flags, valid login, and authenticated mailbox access. The malformed query reproduced a worker panic before the fix and returned normally after it.
+- Earlier local PULSE probes verified login throttling, rejection of plaintext sends, authenticated mailbox access, and a pinned handshake; see the protocol and end-to-end checks below.
 - Browser UI checks verified English/German labels and date formats, local vault unlock, public-contact fingerprint confirmation, and end-to-end send/open of a message with an attached file. The downloaded attachment matched its source bytes. No browser console errors were observed.
 - The Impeccable detector reported 23 findings on the original screen and zero findings on the revised `web/index.html`.
 - Backup tests verified round-trip byte preservation, rejection of a wrong passphrase and tampered archive, omission of temporary files, symlink refusal, output-path restrictions, and non-overwriting restore behavior.
